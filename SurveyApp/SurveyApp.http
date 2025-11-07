@@ -1,0 +1,6 @@
+@SurveyApp_HostAddress = http://localhost:5192
+
+GET {{SurveyApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
